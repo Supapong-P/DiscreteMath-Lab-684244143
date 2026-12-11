@@ -40,7 +40,7 @@ Generate a lab handout, demonstration, assignment, answer key, or C++ truth-tabl
 Use parentheses explicitly. Explain that `^` is bitwise XOR in C++; `!=` expresses Boolean XOR clearly. Do not use `->` for implication. Explain short-circuit evaluation and distinguish `=` from `==`.
 
 ## Lab activity 1 — Fundamental connectives (30 minutes)
-Explain each operator, give its mathematical definition, and show its C++ implementation. Generate the following table with loops, using T and F.
+Explain each operator, give its mathematical definition, and show its C++ implementation (Lab1-1.cpp). Generate the following table with loops, using T and F.
 
 | p | q | ¬p | ¬q | AND | OR | XOR | p→q | p↔q | NAND | NOR |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -75,7 +75,7 @@ int main() {
 Generate columns for conditional `!p || q`, converse `!q || p`, inverse `p || !q`, and contrapositive `q || !p`. Verify that conditional and contrapositive agree, and converse and inverse agree. Explain why the conditional is false only when p is true and q is false.
 
 ## Lab activity 3 — Compound propositions (25 minutes)
-Use three variables and eight assignments. Include intermediate columns for `(p && q) || !r`, `!(p || q)`, and `(p && q) -> r` (mathematical implication, implemented using `implies`). Classify the first and third expressions as contingencies.
+Use three variables and eight assignments. Include intermediate columns for `(p && q) || !r`, `!(p || q)`, and `(p && q) -> r` (mathematical implication, implemented using `implies`). Classify the first and third expressions as contingencies. Implement in C++ Program as Lab1-2.cpp
 
 ```cpp
 #include <iostream>
@@ -110,7 +110,7 @@ For each law, show the mathematical formula, equivalent C++ expressions, interme
 - Biconditional: p ↔ q ≡ (p → q) ∧ (q → p) ≡ (p ∧ q) ∨ (¬p ∧ ¬q).
 - XOR: p ⊕ q ≡ (p ∨ q) ∧ ¬(p ∧ q) ≡ ¬(p ↔ q).
 
-Example verification program:
+Example verification program: Implement in C++ Program as Lab1-3.cpp
 ```cpp
 #include <iostream>
 #include <initializer_list>
