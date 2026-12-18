@@ -1,0 +1,50 @@
+1. Basic sets
+U = {1, 2, 3, 4, 5, 6}
+A = {1, 2, 3}
+B = {3, 4, 5}
+C = {2, 4, 6}
+2 belongs to A: true
+Empty set is a subset of A: PASS
+A is a proper subset of U: PASS
+Order and duplicates do not affect equality: PASS
+
+2. Set operations
+A union B = {1, 2, 3, 4, 5}
+A intersection B = {3}
+A - B = {1, 2}
+Complement of A = {4, 5, 6}
+Symmetric difference = {1, 2, 4, 5}
+
+3. Set identities (example checks)
+Identity union: PASS
+Identity intersection: PASS
+Domination union: PASS
+Domination intersection: PASS
+Idempotent union: PASS
+Idempotent intersection: PASS
+Double complement: PASS
+Commutative union: PASS
+Commutative intersection: PASS
+Associative union: PASS
+Associative intersection: PASS
+Distributive union: PASS
+Distributive intersection: PASS
+De Morgan union: PASS
+De Morgan intersection: PASS
+Absorption union: PASS
+Absorption intersection: PASS
+Complement union: PASS
+Complement intersection: PASS
+Difference identity: PASS
+
+4. Power set and Cartesian product
+P(A) = { {} {1} {2} {1, 2} {3} {1, 3} {2, 3} {1, 2, 3} }
+A x B = (1,3) (1,4) (1,5) (2,3) (2,4) (2,5) (3,3) (3,4) (3,5) 
+
+5. Cardinality
+|A| = 3, |P(A)| = 8, |A x B| = 9
+Power set cardinality: PASS
+Product cardinality: PASS
+Inclusion-exclusion: PASS
+Bijection A -> B: 1->3 2->4 3->5 
+Failures: 0

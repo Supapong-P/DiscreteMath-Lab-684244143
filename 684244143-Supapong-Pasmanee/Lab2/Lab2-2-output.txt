@@ -1,0 +1,57 @@
+1. Functions
+1->2 2->4 3->6 
+Valid total function: PASS
+Injective: PASS
+Surjective: PASS
+Bijective: PASS
+Not injective: PASS
+Not surjective onto larger codomain: PASS
+Inverse: 2->1 4->2 6->3 
+g composed with f: 1->10 2->20 3->30 
+Inverse composition: PASS
+floor(-2.3) = -3, ceil(-2.3) = -2
+
+2. Sequences (indices 0 through 5)
+n=0: arithmetic=2, geometric=1, Fibonacci=0
+n=1: arithmetic=5, geometric=2, Fibonacci=1
+n=2: arithmetic=8, geometric=4, Fibonacci=1
+n=3: arithmetic=11, geometric=8, Fibonacci=2
+n=4: arithmetic=14, geometric=16, Fibonacci=3
+n=5: arithmetic=17, geometric=32, Fibonacci=5
+
+3. Summations (n=5)
+Sum=15, squares=55, cubes=225, geometric=31
+Arithmetic sum: PASS
+Square sum: PASS
+Cube sum: PASS
+Geometric sum: PASS
+Linearity: PASS
+
+4. Matrices
+A+B:
+3 2 
+4 6 
+AB:
+4 4 
+10 8 
+BA:
+2 4 
+7 10 
+Transpose of A:
+1 3 
+2 4 
+Addition commutative: PASS
+Addition associative: PASS
+Addition identity: PASS
+Multiplication identity: PASS
+Multiplication associative: PASS
+Left distributive: PASS
+Right distributive: PASS
+Multiplication not generally commutative: PASS
+Double transpose: PASS
+Transpose of product: PASS
+Boolean product:
+0 1 
+1 1 
+Boolean product: PASS
+Failures: 0
